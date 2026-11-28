@@ -1391,6 +1391,422 @@ h1 {
   }
 }
 
+/* =========================================
+   MOBILE — DESKTOP-LIKE LAYOUT
+   Tetap berdampingan seperti tampilan laptop
+========================================= */
+
+@media (max-width: 700px) {
+
+  .container {
+    width: calc(100% - 24px);
+    max-width: none;
+  }
+
+  .section {
+    padding: 45px 0;
+  }
+
+  /* NAVBAR */
+  .nav {
+    min-height: 58px;
+    gap: 5px;
+  }
+
+  .brand-profile {
+    gap: 6px;
+  }
+
+  .brand-avatar {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  .brand-greeting {
+    font-size: 18px;
+  }
+
+  /* Menu hamburger tetap dipakai agar navbar tidak berdesakan */
+
+  /* HOME */
+  .hero {
+    min-height: 0;
+    padding: 55px 0 45px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.05fr .95fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: clamp(23px, 6vw, 34px);
+    line-height: 1.12;
+    margin-bottom: 12px;
+  }
+
+  .eyebrow {
+    font-size: 7px;
+    letter-spacing: .12em;
+    margin-bottom: 10px;
+  }
+
+  .hero-description {
+    font-size: 9px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    gap: 9px;
+    margin-top: 15px;
+  }
+
+  .button {
+    padding: 9px 12px;
+    font-size: 8px;
+    gap: 6px;
+  }
+
+  .text-link {
+    font-size: 8px;
+  }
+
+  .hero-note {
+    font-size: 7px;
+    margin-top: 20px;
+  }
+
+  .hero-visual {
+    min-height: 0;
+  }
+
+  .portrait-frame {
+    width: 100%;
+    max-width: 190px;
+    height: 220px;
+    border-radius: 48% 48% 16px 16px;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+
+  /* ABOUT */
+  .about-grid {
+    grid-template-columns: .85fr 1.15fr;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .about-visual {
+    max-width: none;
+    width: 100%;
+  }
+
+  .about-image-wrap {
+    height: 220px;
+    border-radius: 90px 90px 14px 14px;
+  }
+
+  .about-copy h2,
+  .section-heading h2 {
+    font-size: clamp(23px, 6vw, 34px);
+    margin-bottom: 10px;
+  }
+
+  .about-lead {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 9px;
+  }
+
+  .body-copy {
+    font-size: 8px;
+    line-height: 1.8;
+  }
+
+  .button-outline {
+    margin-top: 5px;
+  }
+
+  /* EDUCATION */
+  .education-card {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .education-icon {
+    flex-basis: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .education-card h3 {
+    font-size: 12px;
+  }
+
+  .card-kicker,
+  .muted {
+    font-size: 7px;
+  }
+
+  .education-status {
+    display: none;
+  }
+
+  /* EXPERTISE */
+  .expertise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .expertise-card {
+    min-height: 145px;
+    padding: 14px;
+  }
+
+  .expertise-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .expertise-card h3 {
+    font-size: 14px;
+  }
+
+  .expertise-card p {
+    font-size: 9px;
+  }
+
+  /* TOOLKIT */
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .skill-card {
+    padding: 15px 8px;
+  }
+
+  .skill-symbol {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .skill-card h3 {
+    font-size: 10px;
+  }
+
+  .skill-card p {
+    font-size: 8px;
+  }
+
+  /* EXPERIENCE */
+  .experience-card {
+    padding: 15px;
+  }
+
+  .experience-top {
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .experience-card h3 {
+    font-size: 13px;
+  }
+
+  .date-pill {
+    font-size: 7px;
+    padding: 5px 7px;
+  }
+
+  .small-experience {
+    display: flex;
+    gap: 10px;
+  }
+
+  .small-experience .body-copy {
+    max-width: 50%;
+    margin-top: 0;
+  }
+
+  .task-list span,
+  .project-tags span {
+    font-size: 7px;
+    padding: 4px 7px;
+  }
+
+  /* PROJECTS — TETAP DUA KOLOM */
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .project-image {
+    height: 115px;
+  }
+
+  .project-info {
+    padding: 12px;
+  }
+
+  .project-info h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+  }
+
+  .project-info .body-copy {
+    font-size: 8px;
+  }
+
+  .project-status {
+    font-size: 7px;
+    padding-top: 10px;
+  }
+
+  /* CERTIFICATES */
+  .certificate-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .certificate-card {
+    display: block;
+    padding: 7px;
+  }
+
+  .certificate-image {
+    height: 75px;
+  }
+
+  .certificate-card h3 {
+    font-size: 10px;
+    margin: 8px 2px 3px;
+  }
+
+  .certificate-card p {
+    font-size: 7px;
+    margin: 0 2px;
+  }
+
+  /* CONTACT */
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .contact-copy h2 {
+    font-size: clamp(25px, 7vw, 36px);
+  }
+
+  .contact-copy .body-copy {
+    font-size: 9px;
+  }
+
+  .contact-socials {
+    gap: 5px;
+    margin-top: 12px;
+  }
+
+  .social-link {
+    padding: 6px 8px;
+    gap: 4px;
+    font-size: 8px;
+  }
+
+  .social-link svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .email-link {
+    font-size: 9px;
+    margin-top: 12px;
+  }
+
+  .contact-form {
+    padding: 12px;
+  }
+
+  .contact-form label {
+    font-size: 8px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 8px;
+    font-size: 8px;
+    margin-bottom: 9px;
+  }
+
+  .form-hint {
+    font-size: 7px;
+  }
+
+  /* FOOTER */
+  .footer-inner {
+    grid-template-columns: auto 1fr auto;
+    gap: 5px;
+  }
+
+  .footer-name {
+    font-size: 15px;
+  }
+
+  .footer-inner p {
+    font-size: 7px;
+    white-space: normal;
+  }
+
+  .footer-inner > span {
+    font-size: 7px;
+  }
+}
+
+/* HP KECIL */
+@media (max-width: 380px) {
+
+  .hero-grid {
+    gap: 8px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .portrait-frame {
+    height: 190px;
+  }
+
+  .about-grid {
+    gap: 10px;
+  }
+
+  .about-image-wrap {
+    height: 190px;
+  }
+
+  .brand-greeting {
+    font-size: 16px;
+  }
+
+  .project-image {
+    height: 95px;
+  }
+
+  .contact-form {
+    padding: 9px;
+  }
+}
+
 /* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
